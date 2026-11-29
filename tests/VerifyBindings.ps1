@@ -1,8 +1,10 @@
 param(
-    [string]$GameDir = 'D:\SteamLibrary\steamapps\common\Super Fantasy Kingdom',
-    [string]$ProfileDir = "$PSScriptRoot/../.analysis/profile"
+    [string]$GameDir = $env:GameDir,
+    [string]$ProfileDir = $env:ProfileDir
 )
 $ErrorActionPreference = 'Stop'
+if (!$GameDir) { throw 'Set GameDir or pass -GameDir to select the Super Fantasy Kingdom installation.' }
+if (!$ProfileDir) { throw 'Set ProfileDir or pass -ProfileDir to select the BepInEx profile root.' }
 $root = (Resolve-Path "$PSScriptRoot/..").Path
 $core = (Resolve-Path "$ProfileDir/BepInEx/core").Path
 $managed = "$GameDir/Super Fantasy Kingdom_Data/Managed"

@@ -39,7 +39,7 @@ files = {
     "CHANGELOG.md": (root / "CHANGELOG.md").read_bytes(),
     dll_entry: dll,
     "manifest.json": (listing / "manifest.json").read_bytes(),
-    "README.md": (listing / "DETAILS.md").read_bytes(),
+    "README.md": (listing / "README.md").read_bytes(),
     "icon.png": (listing / "icon.png").read_bytes(),
 }
 dist = args.output_dir or root / "dist"

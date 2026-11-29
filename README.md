@@ -2,6 +2,12 @@
 
 Ten cursed relics join Super Fantasy Kingdom’s native reward cards. Each offers a run-wide Gift and a red Curse.
 
+## Installation
+
+1. Choose **Install with App** on [Thunderstore](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedRelics/) or install **CursedRelics** by **GKJ** from your Super Fantasy Kingdom profile.
+2. Allow the manager to install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
+3. Start the game modded and load your kingdom. For manual installation, extract `plugins/CursedRelics.dll` into the profile's `BepInEx/plugins` directory.
+
 ## Features
 
 - Ten relics with original pixel-art icons, a plum-and-crimson frame, and native card focus.
@@ -13,6 +19,15 @@ Ten cursed relics join Super Fantasy Kingdom’s native reward cards. Each offer
 1. Open a boss, kingdom, or worker relic chest with three eligible choices. A cursed relic can take one slot at a default chance of 35%. Bell of the Last Watch and Gilded Rampart require a built wall.
 2. Read the Gift and Curse together before choosing. Click a card or use the game's controller focus and confirm buttons. In a cursed row, Tab and Shift+Tab focus cards and Enter chooses the focused card.
 3. After the first modded launch, adjust `CursedChancePercent` under `[Rewards]` in `BepInEx/config/gkj.cursedrelics.cfg`. Set it to `0` to stop new cursed offers. Keep the mod enabled when continuing a kingdom that owns its relics.
+
+## Compatibility
+
+- Tested on Super Fantasy Kingdom **0.8.070** with the other [GKJ mods](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
+- [Cursed Equipment](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedEquipment/) adds separate gear effects for individual wearers. [Relic Loadout Journal](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/RelicLoadoutJournal/) can show the cursed relics you finished a run with.
+- [Weekly Contracts](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/WeeklyContracts/) can include a cursed choice in an eligible relic reward. [Amaya Without Cooldown](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/AmayaWithoutCooldown/) keeps Amaya’s ordinary shop stock. [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/) can add its own eligible choices alongside the cursed pool.
+- [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/) keeps its paid relic rewards ordinary by default. Enable `AllowPaidWager` for a chance of a cursed option. Wall-capacity changes preserve a wager. A hit that removes wall health counts as damage.
+- [Nights of Terror](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/NightsOfTerror/) can add a second wave within the same night. Keep Cursed Relics enabled when continuing a kingdom that owns its relics.
+- These community mods can share the same profile. [Achievement Enabler](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/AchievementEnabler/), [Bakery Uses Wheat](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/BakeryUsesWheat/), [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/), [Right Click Skip](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/RightClickSkip/), and [Tavern Food Priorities](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/TavernFoodPriorities/).
 
 ## Screenshots
 
@@ -102,26 +117,23 @@ All ten relic rewards appear below at 1.5× UI scale. Each card’s Gift and Cur
 
 **Curse**  Units lose 20% Power that night.
 
-## Compatibility
-
-- Tested on Super Fantasy Kingdom **0.8.070** with the other [GKJ mods](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
-- [Cursed Equipment](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedEquipment/) adds separate gear effects for individual wearers. [Relic Loadout Journal](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/RelicLoadoutJournal/) can show the cursed relics you finished a run with.
-- [Weekly Contracts](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/WeeklyContracts/) can include a cursed choice in an eligible relic reward. [Amaya Without Cooldown](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/AmayaWithoutCooldown/) keeps Amaya’s ordinary shop stock. [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/) can add its own eligible choices alongside the cursed pool.
-- [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/) keeps its paid relic rewards ordinary by default. Enable `AllowPaidWager` for a chance of a cursed option. Wall-capacity changes preserve a wager. A hit that removes wall health counts as damage.
-- [Nights of Terror](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/NightsOfTerror/) can add a second wave within the same night. Keep Cursed Relics enabled when continuing a kingdom that owns its relics.
-- These community mods can share the same profile. [Achievement Enabler](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/AchievementEnabler/), [Bakery Uses Wheat](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/BakeryUsesWheat/), [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/), [Right Click Skip](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/RightClickSkip/), and [Tavern Food Priorities](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/TavernFoodPriorities/).
-
-## Installation
-
-1. Choose **Install with App** on [Thunderstore](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedRelics/) or install **CursedRelics** by **GKJ** from your Super Fantasy Kingdom profile.
-2. Allow the manager to install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
-3. Start the game modded and load your kingdom. For manual installation, extract `plugins/CursedRelics.dll` into the profile's `BepInEx/plugins` directory.
-
 ## Development
+
+Set the build inputs in the [contributor guide](CONTRIBUTING.md#build-and-test) before running the build or package commands.
 
 The 0.2.14 DLL passed focused mouse, keyboard, and virtual-controller checks in Human and Undead at 1× and 1.5× on game build 0.8.069. The same DLL was included in the 0.8.070 combined lineup and its fresh Continue checks in both kingdoms.
 
-See the [contribution guide](CONTRIBUTING.md) for local builds and issue reports. The original mod code is released under the [MIT License](LICENSE). Super Fantasy Kingdom and its assets retain their respective ownership.
+See the [contribution guide](CONTRIBUTING.md) for local builds and issue reports.
+
+See the [Thunderstore player guide](thunderstore/README.md) for the packaged README source.
+
+## Contributing
+
+See the [contributing guide](CONTRIBUTING.md) for build inputs, checks, and issue reports.
+
+## License and Credits
+
+The original mod code is released under the [MIT License](LICENSE). Super Fantasy Kingdom and its assets retain their respective ownership.
 
 ## Support
 

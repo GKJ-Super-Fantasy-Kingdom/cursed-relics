@@ -1,5 +1,10 @@
 # 0.2.14
 
+## 0.2.15 - 2026-12-01
+
+- Verify compatibility with Super Fantasy Kingdom 0.8.071.
+- Ask players to report an issue only if they encounter a problem while using the mod on an unverified build.
+
 Use the native white focus rim on actionable cursed relic cards during hover, focus, and press. Refresh the package icon and card gallery. Update the compatibility notes for Super Fantasy Kingdom 0.8.070.
 
 # 0.2.13

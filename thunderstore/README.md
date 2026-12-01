@@ -104,6 +104,8 @@ All ten relic rewards appear below at 1.5× UI scale. Each card’s Gift and Cur
 
 ## Compatibility
 
+Runs on Super Fantasy Kingdom **0.8.071**.
+
 - Tested on Super Fantasy Kingdom **0.8.070** with the other [GKJ mods](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
 - [Cursed Equipment](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedEquipment/) adds separate gear effects for individual wearers. [Relic Loadout Journal](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/RelicLoadoutJournal/) can show the cursed relics you finished a run with.
 - [Weekly Contracts](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/WeeklyContracts/) can include a cursed choice in an eligible relic reward. [Amaya Without Cooldown](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/AmayaWithoutCooldown/) keeps Amaya’s ordinary shop stock. [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/) can add its own eligible choices alongside the cursed pool.

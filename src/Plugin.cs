@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace CursedRelics
 {
-    [BepInPlugin("gkj.cursedrelics", "Cursed Relics", "0.2.14")]
+    [BepInPlugin("gkj.cursedrelics", "Cursed Relics", "0.2.15")]
     [BepInDependency("sfk.weeklycontracts", BepInDependency.DependencyFlags.SoftDependency)]
     [BepInDependency("gkj.holdtheline", BepInDependency.DependencyFlags.SoftDependency)]
     public sealed class Plugin : BaseUnityPlugin
@@ -20,6 +20,15 @@ namespace CursedRelics
 
         void Awake()
         {
+            const string testedGameVersion = "0.8.071";
+            var runningGameVersion = UnityEngine.Application.version;
+            if (!System.Version.TryParse(runningGameVersion, out var gameVersion) ||
+                gameVersion > new System.Version(testedGameVersion))
+            {
+                Logger.LogWarning($"Super Fantasy Kingdom {runningGameVersion} is untested for this mod. " +
+                    $"Last tested on {testedGameVersion}. If you encounter an issue while playing with this mod, report it at https://github.com/GKJ-Super-Fantasy-Kingdom/cursed-relics/issues");
+            }
+
             Log = Logger;
             Chance = Config.Bind("Rewards", "CursedChancePercent", 35,
                 new ConfigDescription("Chance for one cursed option in an eligible three-relic reward.",

@@ -1,18 +1,21 @@
 # Current release
 
-Package `CursedRelics`. Source manifest version `0.2.14`.
+- Status — Local package verified.
+- Package — CursedRelics 0.2.15
+- Game — Super Fantasy Kingdom 0.8.071
+- ZIP filename — CursedRelics-0.2.15.zip
+- ZIP SHA-256 — 8457b0530c6aa4a592d9636107b9e3983d73b4a420b55da03772fadc72fbfbd9
+- DLL SHA-256 — 48a16bc4ecd27ada92d547347bb53eae5fbe5455ab05d2b978f2d77f66c0826d
+- Verified on — 2026-12-01
+- Evidence scope — Installed game checks, package verification and managed-code equivalence with the live-tested candidate.
 
 ## Build and package inputs
 
-- C# project and checks. [CursedRelics.csproj](../../CursedRelics.csproj) · [tests](../../tests)
-- Package manifest, icon, and recipe. [thunderstore/manifest.json](../../thunderstore/manifest.json) · [thunderstore/icon.png](../../thunderstore/icon.png) · [package.py](../../package.py)
-- Packaged README source. [thunderstore/DETAILS.md](../../thunderstore/DETAILS.md)
-- Approved screenshots. [docs/screenshots](../../docs/screenshots)
-- Working source license. [LICENSE](../../LICENSE)
+- [Build project](../../CursedRelics.csproj), [package recipe](../../package.py), [manifest](../../thunderstore/manifest.json), [player guide](../../thunderstore/README.md), and [icon](../../thunderstore/icon.png).
+- Source revision 1402e1eb56d0a00aa5c4ab00c5b009fa71911ef0. The package was built from an isolated clean revision against Steam build 27039786 and the BepInEx 5 loader.
 
-## Release record
+## Verification
 
-- Verified public version `0.2.14` in Super Fantasy Kingdom → Mods. [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedRelics/)
-- Source tag `v0.2.14` at `6862b2050df26498590a234d78e027be74b78ec2`. [GitHub tag](https://github.com/GKJ-Super-Fantasy-Kingdom/cursed-relics/tree/v0.2.14)
-- Exact public ZIP SHA-256 `cf22a9ff2f01de58e63021819d8a05ace6aec9b8763372b0de1313779dd54772`.
-- Packaged DLL SHA-256 `145d636c520351ab4f29b999d68953a4b83686c154ef9449435a88fa3958ec91`.
+- Checked manifest, plugin name and version, archive member inventory, icon, README and license bytes.
+- Compared the release DLL with the candidate. Managed signatures, method bodies, exception handlers, dependency references, and embedded resources matched after allowing for version metadata.
+- The prior-version DLL loaded in the combined Human and Undead gameplay and Continue checks.
